@@ -169,5 +169,5 @@ La guía con el guion de 10 minutos y respuestas técnicas está en
 
 Repositorio GitHub: <https://github.com/Paullage12/VigiaR-o>.
 
-Versión de entrega: `v1.0.0`. Completar primero los datos del equipo y verificar
-el estado del tag publicado antes de presentar la entrega.
+Versión de entrega: `v1.0.0`. Los nombres y roles del equipo siguen como
+marcadores y deben reemplazarse antes de presentar la entrega.

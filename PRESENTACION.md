@@ -1,8 +1,8 @@
 # VigíaRío — guía de presentación (10 minutos)
 
 Completar los campos de integrantes y la sección Git con los datos reales del
-equipo. No afirmar que existe un PR o conflicto resuelto hasta verificarlo en el
-repositorio.
+equipo antes de presentar. No afirmar que existe un PR o conflicto resuelto
+hasta verificarlo en el repositorio.
 
 ## Guion por tiempo
 
